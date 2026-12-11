@@ -1,0 +1,23 @@
+{% assign list = include.data %}
+{% if list %}
+<section class="section {{ include.cls }}-section">
+
+  <h2 class="section-title">
+    <span class="fa-stack fa-xs">
+      <i class="fas fa-circle fa-stack-2x"></i>
+      <i class="fas {{ include.icon }} fa-stack-1x fa-inverse"></i>
+    </span>
+    {{ list.title }}
+  </h2>
+
+  {% for entry in list.items %}
+  <div class="item">
+    <span class="project-title">{{ entry.title }}</span>
+    {% if entry.details %}
+    <div class="publication-conference">{{ entry.details }}</div>
+    {% endif %}
+  </div><!--//item-->
+  {% endfor %}
+
+</section><!--//section-->
+{% endif %}

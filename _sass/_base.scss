@@ -225,6 +225,11 @@ p {
         color: $text-grey;
         margin-bottom: 1px;
     }
+    .presentations-section, .teaching-section {
+        .item {
+            margin-bottom: 15px;
+        }
+    }
     .publications-section {
         .intro {
             margin-bottom: 30px;
@@ -245,6 +250,10 @@ p {
         font-size: 14px;
         margin-top: 0;
         margin-bottom: 12px;
+    }
+    .skill-items {
+        color: $text-grey;
+        margin-bottom: 0;
     }
     .level-bar {
         height: 12px;

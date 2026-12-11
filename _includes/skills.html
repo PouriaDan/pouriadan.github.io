@@ -17,10 +17,14 @@
 
       <h3 class="level-title">{{ skill.name }}</h3>
 
+      {% if skill.items %}
+      <p class="skill-items">{{ skill.items }}</p>
+      {% else %}
       <div class="level-bar">
         <div class="level-bar-inner" data-level="{{ skill.level }}">
         </div>
       </div><!--//level-bar-->
+      {% endif %}
 
     </div><!--//item-->
     {% endfor %}
