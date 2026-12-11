@@ -3,6 +3,7 @@
 #
 
 sidebar:
+<<<<<<< HEAD
     about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
     education: False # set to False if you want education in main section instead of in sidebar
 
@@ -199,6 +200,409 @@ skills:
 
       - name: Bioinformatics
         items: Nanopore signal analysis, BWA-MEM, minimap2, pysam
+=======
+  position: right # position of the sidebar : left or right
+  about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
+  education: True # set to False if you want education in main section instead of in sidebar
+
+  # Profile information
+  name: Alan Doe
+  tagline: Full Stack Developer
+  avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+    # Profile information
+    name: Pooria Daneshvar Kakhaki
+    tagline: Ph.D. Candidate in Computer Engineering · Deep Learning · Sequence Modeling · Computer Vision
+    avatar: masked-me-prof.jpeg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+
+  # Sidebar links
+  email: example@email.com
+  phone: 012 345 6789
+  timezone: America/Cancun # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
+  citizenship:
+  website: https://example.com/ # Include the full website URL, including "http://" or "https://".
+  linkedin: alandoe
+  xing: alandoe
+  github: jekyll
+  telegram: # add your nickname without '@' sign
+  gitlab:
+  bitbucket:
+  bluesky: '@jekyllrb.bsky.social' # Specify your full Bluesky handle
+  twitter: '@jekyllrb'
+  stack-overflow: # Number/Username, e.g. 123456/alandoe
+  codewars:
+  goodreads: # Number-Username, e.g. 123456-alandoe
+  mastodon: # Please include your full Mastodon link here.
+  hackerrank: # Please provide your HackerRank username.
+  leetcode: # Please provide your LeetCode username.
+  pdf: # Add a PDF link here if you want to include a PDF custom version in your resume.
+    # Sidebar links
+    email: daneshvarkakhaki.p@gmail.com
+    phone:
+    website:
+    location: Boston, MA
+    linkedin: pooria-daneshvar
+    xing:
+    github: PouriaDan
+    google-scholar: w0AgmS8AAAAJ
+    telegram:
+    gitlab:
+    bitbucket:
+    twitter:
+    stack-overflow:
+    codewars:
+    goodreads:
+    pdf: PooriaDaneshvarKakhaki_Resume.pdf
+
+  languages:
+    title: Languages
+    info:
+    - idiom: English
+      level: Native
+    languages:
+      - idiom: Farsi (Persian)
+        level: Native
+
+    - idiom: French
+      level: Professional
+
+    - idiom: Spanish
+      level: Professional
+      - idiom: English
+        level: Fluent
+
+  interests:
+    title: Interests
+    info:
+    - item: Climbing
+      link:
+    interests:
+      - item: Rock Music
+        link:
+
+
+    - item: Snowboarding
+      link:
+
+
+    - item: Cooking
+      link:
+      - item: Video Games
+        link:
+
+
+career-profile:
+  title: Career Profile
+  summary: |
+    Summarise your career here lorem ipsum dolor sit amet, consectetuer
+    adipiscing elit. You can [download this free resume/CV template here]().
+    Aenean commodo ligula eget dolor aenean massa. Cum sociis natoque
+    penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+    Donec quam felis, ultricies nec, pellentesque eu.
+    Second paragraph if required.
+    title: About me
+    summary: |
+        I am a Computer Engineering Ph.D. candidate at Northeastern University specializing in deep learning,
+        transformer-based sequence modeling, and computer vision. I build multitask models for classifying and
+        segmenting large-scale, noisy time-series signals, with first-author publications in bioinformatics and
+        computer vision.
+
+        I am experienced in PyTorch, end-to-end model development, and multi-GPU training, with prior industry
+        experience in data science and software engineering. I am currently **seeking Machine Learning Engineering
+        and Applied Research internships**.
+
+education:
+  title: Education
+  info:
+  - degree: MSc in Computer Science
+    university: University of London
+    time: 2011 - 2012
+    details: |
+      Describe your study here lorem ipsum dolor sit amet, consectetuer
+      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+      sociis natoque penatibus et magnis dis parturient montes, nascetur
+      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
+      pretium quis, sem.
+        - Bullet point
+        - Bullet point
+  - degree: BSc in Applied Mathematics
+    university: Bristol University
+    time: 2007 - 2011
+    details: |
+      Describe your study here lorem ipsum dolor sit amet, consectetuer
+      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+      sociis natoque penatibus et magnis dis parturient montes, nascetur
+      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
+      pretium quis, sem.
+        - Bullet point
+        - Bullet point
+
+    - degree: Ph.D. in Computer Engineering
+      university: Northeastern University, Boston, MA
+      time: Sep 2022 – Expected May 2028
+      details: |
+        GPA: 4.0 / 4.0
+
+        Dissertation: *tRNA Isodecoder Analysis Using Nanopore Ionic Current Signals and Deep Learning*
+    - degree: M.S. in Data Science
+      university: Northeastern University, Boston, MA (earned en route to the Ph.D.)
+      time: Sep 2022 – Aug 2025
+      details: |
+        GPA: 3.97 / 4.0
+    - degree: M.Sc. in Computer Engineering – Artificial Intelligence
+      university: Amirkabir University of Technology (Tehran Polytechnic)
+      time: Sep 2019 – Aug 2022
+      details: |
+    - degree: B.Sc. in Computer Engineering – Information Technology
+      university: Sharif University of Technology
+      time: Sep 2013 – Aug 2018
+      details: |
+
+experiences:
+  title: Experiences
+  info:
+  - role: Lead Developer
+    time: 2015 - Present
+    company: Startup Hubs, San Francisco
+    details: |
+      Describe your role here lorem ipsum dolor sit amet, consectetuer
+      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+      Cum sociis natoque penatibus et magnis dis parturient montes,
+      nascetur ridiculus mus. Donec quam felis, ultricies nec,
+      pellentesque eu, pretium quis, sem. Nulla consequat massa quis
+      enim. Donec pede justo. Sed ut perspiciatis unde omnis iste natus
+      error sit voluptatem accusantium doloremque laudantium, totam rem
+      aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
+      architecto beatae vitae dicta sunt explicabo.
+        - Bullet point
+        - Bullet point
+  - role: Senior Software Engineer
+    time: 2014 - 2015
+    company: Google, London
+    details: |
+      Describe your role here lorem ipsum dolor sit amet, consectetuer
+      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+      Cum sociis natoque penatibus et magnis dis parturient montes,
+      nascetur ridiculus mus. Donec quam felis, ultricies nec,
+      pellentesque eu, pretium quis, sem.
+        - Bullet point
+        - Bullet point
+  - role: UI Developer
+    time: 2012 - 2014
+    company: Amazon, London
+    details: |
+      Describe your role here lorem ipsum dolor sit amet, consectetuer
+      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+      Cum sociis natoque penatibus et magnis dis parturient montes,
+      nascetur ridiculus mus. Donec quam felis, ultricies nec,
+      pellentesque eu, pretium quis, sem.
+        - Bullet point
+        - Bullet point
+
+certifications:
+  title: Certifications
+  list:
+  - name: CV Builder
+    start: 2020
+    end: 2021
+    organization: Microsoft
+    credentialid: 111-222
+    credentialurl: www.google.com
+    credentialname: Google
+    details: |
+      Details about cert. Lorem ipsum dolor sit amet, consectetur
+      adipiscing elit.
+      Nullam eget orci purus. Nullam ultrices neque nibh.
+      Aenean fermentum, felis vulputate suscipit accumsan,
+      sem enim bibendum augue, sed convallis arcu lacus at dui.
+      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
+      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
+      Praesent venenatis erat non augue suscipit consectetur.
+
+      Second paragraph. Sed eleifend enim ante, vitae efficitur purus
+      fringilla vel. Ut euismod, sem sed vulputate venenatis,
+      justo diam viverra velit, sed rhoncus leo leo eu justo.
+      Suspendisse placerat risus ante, sed porta nisi blandit at.
+  - name: Git learning
+    start: 2019
+    end:
+    organization: Microsoft
+    credentialid: 111-222
+    credentialurl: www.github.com
+    credentialname: Github
+    details: |
+      Older certification. Lorem ipsum dolor sit amet, consectetur
+      adipiscing elit.
+      Nullam eget orci purus. Nullam ultrices neque nibh.
+      Aenean fermentum, felis vulputate suscipit accumsan,
+      sem enim bibendum augue, sed convallis arcu lacus at dui.
+      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
+      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
+      Praesent venenatis erat non augue suscipit consectetur.
+
+projects:
+  title: Projects
+  intro: >
+    You can list your side projects in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+  assignments:
+  - title: Velocity
+    link: "#hook"
+    tagline: "A responsive website template designed to help startups promote, market and sell their products."
+
+  - title: DevStudio
+    link: "#"
+    tagline: "A responsive website template designed to help web developers/designers market their services."
+
+  - title: Tempo
+    link: "#"
+    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+
+  - title: Atom
+    link: "#"
+    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
+
+  - title: Delta
+    link: "#"
+    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
+    title: Open-Source Software
+    intro:
+    assignments:
+      - title: tRNAZAP
+        link: https://github.com/genometechlab/tRNAZAP
+        tagline: Deep learning toolkit for nanopore tRNA signal analysis — a multitask transformer for joint classification and segmentation of raw ionic current signals.
+      - title: CurrentView
+        link: https://github.com/genometechlab/currentview
+        tagline: Visualization and comparison of nanopore ionic current signals (Python API and interactive web app).
+
+oss:
+  title: OSS Contributions
+  intro: >
+    You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+  contributions:
+  - title: Tempo
+    link: "#"
+    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+
+  - title: Atom
+    link: "#"
+    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
+
+  - title: Delta
+    link: "#"
+    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
+
+publications:
+  title: Publications
+  intro: |
+    You can list your publications in this section. Lorem ipsum dolor sit
+    amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
+    bibendum fringilla a eu lectus.
+  papers:
+  - title: The Art of Computer Programming
+    link: "#"
+    authors: Donald E. Knuth
+    conference: Addison-Wesley, 1968
+
+  - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
+    link: "#"
+    authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
+    conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
+
+  - title: A syntax directed compiler for Algol 60
+    link: "#"
+    authors: Edgar T. Irons
+    conference: "Comm. ACM 4 (1961), 51–55"
+    title: Publications
+    intro: |
+        † Co-first authors (equal contribution). Full list on [Google Scholar](https://scholar.google.com/citations?user=w0AgmS8AAAAJ&hl=en).
+    papers:
+      - title: "tRNAZAP: Deep learning toolkit for nanopore tRNA signal analysis"
+        authors: P. Daneshvar Kakhaki, S. Akeson, N. Ghohabi Esfahani, R. L. Abu-Shumays, M. Jain
+        conference: bioRxiv, 2026
+        link:
+      - title: tRNA isodecoder analysis using Nanopore ionic current signals and deep learning
+        authors: S. Akeson†, P. Daneshvar Kakhaki†, N. Ghohabi Esfahani, … M. Jain
+        conference: bioRxiv, 2026 (under review, Genome Biology)
+        link:
+      - title: Intact and single-molecule analysis of heparan sulfate
+        authors: P. Hristov, P. Daneshvar Kakhaki, T. Tzadikario, … M. Jain, R. A. Flynn
+        conference: bioRxiv, 2026
+        link:
+      - title: "CurrentView: a tool for visualization and comparison of nanopore ionic current signals"
+        authors: P. Daneshvar Kakhaki, N. Ghohabi Esfahani, S. Akeson, M. Jain
+        conference: Bioinformatics, 42(4):btag161, 2026
+        link:
+      - title: Assessment of nanopore RNA modification calling in human cell lines and synthetic systems
+        authors: N. Ghohabi Esfahani, A. J. Stein, S. Akeson, T. Tzadikario, C. Powell, P. Daneshvar Kakhaki, et al.
+        conference: Genome Biology, 27:190, 2026
+        link:
+      - title: "Challenges in Video-Based Infant Action Recognition: A Critical Examination of the State of the Art"
+        authors: E. Hatamimajoumerd†, P. Daneshvar Kakhaki†, X. Huang, L. Luan, S. Amraee, S. Ostadabbas
+        conference: IEEE/CVF WACV Workshops, 2024, pp. 21–30
+        link:
+      - title: Posture-Based Infant Action Recognition in the Wild with Very Limited Data
+        authors: X. Huang, L. Luan, E. Hatamimajoumerd, M. Wan, P. Daneshvar Kakhaki, R. Obeid, S. Ostadabbas
+        conference: IEEE/CVF CVPR Workshops, 2023, pp. 4912–4921
+        link:
+
+presentations:
+    title: Presentations
+    items:
+      - title: tRNA Isodecoder Analysis using Nanopore Ionic Current Signals and Deep Learning
+        details: Poster · NHGRI Advances in Genomic Technology Development (AGTD) Meeting, 2026
+      - title: "Divide the Signal, Conquer tRNA: Nanopore Ionic Current Classification — tRNA and Beyond"
+        details: Poster · Keystone Symposia, AI in Molecular Biology, Santa Fe, NM, Sep 2025
+
+teaching:
+    title: Teaching
+    items:
+      - title: Teaching Assistant — Supervised Machine Learning
+        details: Northeastern University · Summer 2025
+      - title: Teaching Assistant — Computing Fundamentals for Engineers
+        details: Northeastern University · Fall 2024, Spring 2025
+      - title: Teaching Assistant — Foundations of Programming
+        details: Sharif University of Technology · Fall 2017
+
+recommendations:
+  title: Recommendations
+  list:
+  - person: Yareli Perez
+    email: perezyareli@example.com
+    phone: 012 345 6789
+    role: General Director at example.com
+    recommendation: |
+      Alan Doe is a super employee!
+  - person: Lara Henderson
+    email: larah@example.com
+    phone: 012 345 6789
+    role: General Director at example.com
+    recommendation: |
+      I would like to work with Alan Doe again!
+
+      He is a great employee!
+
+skills:
+  title: Skills &amp; Proficiency
+    title: Technical Skills
+
+  toolset:
+  - name: Python & Django
+    level: 98%
+
+  - name: Javascript & jQuery
+    level: 98%
+
+  - name: Angular
+    level: 98%
+
+  - name: HTML5 & CSS
+    level: 95%
+
+  - name: Ruby on Rails
+    level: 85%
+
+  - name: Sketch & Photoshop
+    level: 60%
+>>>>>>> upstream/master
 
 footer: >
-    Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
