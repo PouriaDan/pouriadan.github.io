@@ -2,14 +2,16 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Teaching assistant positions.
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 4
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+### Northeastern University
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+- **Supervised Machine Learning**, Teaching Assistant, Summer 2025
+- **Computing Fundamentals for Engineers**, Teaching Assistant, Fall 2024 and Spring 2025
 
-{% include courses.liquid %}
+### Sharif University of Technology
+
+- **Foundations of Programming**, Teaching Assistant, Fall 2017

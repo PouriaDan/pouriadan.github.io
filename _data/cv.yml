@@ -1,189 +1,211 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Pooria Daneshvar Kakhaki
+  label: Ph.D. Candidate in Computer Engineering
+  email: daneshvarkakhaki.p@gmail.com
+  location: Boston, MA
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Computer Engineering Ph.D. candidate specializing in deep learning, transformer-based sequence modeling, and computer vision. Builds multitask models for classifying and segmenting large-scale, noisy time-series signals, with first-author publications in bioinformatics and computer vision. Experienced in PyTorch, end-to-end model development, and multi-GPU training, with prior industry experience in data science and software engineering.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: PouriaDan
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: pooria-daneshvar
+    - network: Google Scholar
+      username: w0AgmS8AAAAJ
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Northeastern University
+        location: Boston, MA
+        area: Computer Engineering
+        studyType: Ph.D.
+        start_date: 2022-09
+        end_date: 2028-05
+        score: "GPA: 4.0 / 4.0"
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Dissertation: tRNA Isodecoder Analysis Using Nanopore Ionic Current Signals and Deep Learning"
+          - Expected May 2028
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Northeastern University
+        location: Boston, MA
+        area: Data Science
+        studyType: M.S.
+        start_date: 2022-09
+        end_date: 2025-08
+        score: "GPA: 3.97 / 4.0"
         highlights:
-          - Description 1.
-          - Description 2.
+          - Earned en route to the Ph.D.
+
+      - institution: Amirkabir University of Technology (Tehran Polytechnic)
+        location: Tehran, Iran
+        area: Computer Engineering – Artificial Intelligence
+        studyType: M.Sc.
+        start_date: 2019-09
+        end_date: 2022-08
+
+      - institution: Sharif University of Technology
+        location: Tehran, Iran
+        area: Computer Engineering – Information Technology
+        studyType: B.Sc.
+        start_date: 2013-09
+        end_date: 2018-08
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: GenomeTechLab, Northeastern University
+        position: Graduate Research Assistant (Advisor - Prof. Miten Jain)
+        location: Boston, MA
+        start_date: 2024-09
+        end_date: present
+        summary: Deep learning for tRNA analysis from nanopore sequencing (Ph.D. research).
         highlights:
-          - Relativity
-          - Description 2.
+          - Developed tRNAZAP, a multitask transformer that jointly classifies and segments raw, noisy sensor time series, separating near-identical classes (tRNA isodecoders that differ by only a few nucleotides). Trained on millions of signals across multiple GPUs, reaching about 98% accuracy and 0.98 segmentation IoU on models for E. coli and S. cerevisiae.
+          - Designed a model-guided alignment stage on top of these predictions (augmented Needleman–Wunsch, Smith–Waterman fallback), recovering 2.6% (E. coli) and 13.1% (S. cerevisiae) more aligned reads than BWA-MEM at higher alignment identity.
+          - Built and released CurrentView, an open-source nanopore signal visualization and analysis toolkit (Python API and interactive web app) with reference-guided signal comparison, UMAP embeddings, and GMM clustering.
+          - Contributed to a benchmark of nanopore RNA-modification calling across human cell lines and synthetic controls, including in vitro transcription (IVT)–based false-positive correction.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Augmented Cognition Lab (ACLab), Northeastern University
+        position: Graduate Research Assistant (Advisor - Prof. Sarah Ostadabbas)
+        location: Boston, MA
+        start_date: 2022-09
+        end_date: 2024-08
+        summary: Deep learning for video-based infant action recognition.
         highlights:
-          - Description 1.
-          - Description 2.
+          - Co-led a critical review of video-based infant action recognition, annotating a small infant dataset, benchmarking major state-of-the-art models, and analyzing open challenges quantitatively and qualitatively.
+          - Contributed to a posture-based infant action recognition approach using graph convolutional neural networks, designed for in-the-wild video with very limited training data.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Amirkabir University of Technology (Tehran Polytechnic)
+        position: Graduate Researcher
+        location: Tehran, Iran
+        start_date: 2021-09
+        end_date: 2022-07
+        summary: Segmentation and tracking of small objects in videos (M.Sc. thesis).
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Implemented a deep learning segmentation model in PyTorch focused on small objects in low-resolution video.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Tosan Ofogh Hezare Co.
+        position: Data Scientist & Software Engineer
+        location: Tehran, Iran
+        start_date: 2019-04
+        end_date: 2020-02
+        highlights:
+          - Built an AI-based decision-support system for trading London Stock Exchange–listed equities.
+          - Built a model to predict the impact of English-language news on the stock prices of major petroleum firms, using BERT embeddings as features for lightweight neural network and classical ML classifiers.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Abardade Gozaran Karansew (Ostadkar.pro)
+        position: Data Analytics & Business Intelligence Intern
+        location: Tehran, Iran
+        start_date: 2018-06
+        end_date: 2019-03
+        highlights:
+          - Helped establish the company's Data Analytics team, replacing manual Excel reporting with automation.
+          - Built a real-time monitoring dashboard with Python and SQL to track business performance.
+          - Designed and deployed 200+ reporting tools for teams and executives, enabling data-driven decisions.
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: "tRNAZAP: Deep learning toolkit for nanopore tRNA signal analysis"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - "**P. Daneshvar Kakhaki**"
+          - S. Akeson
+          - N. Ghohabi Esfahani
+          - R. L. Abu-Shumays
+          - M. Jain
+        publisher: bioRxiv
+        releaseDate: 2026
+        url: https://github.com/genometechlab/tRNAZAP
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: tRNA isodecoder analysis using Nanopore ionic current signals and deep learning
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - S. Akeson†
+          - "**P. Daneshvar Kakhaki**†"
+          - N. Ghohabi Esfahani
+          - "..."
+          - M. Jain
+        publisher: bioRxiv (under review, Genome Biology)
+        releaseDate: 2026
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: Intact and single-molecule analysis of heparan sulfate
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - P. Hristov
+          - "**P. Daneshvar Kakhaki**"
+          - T. Tzadikario
+          - "..."
+          - M. Jain
+          - R. A. Flynn
+        publisher: bioRxiv
+        releaseDate: 2026
+
+      - title: "CurrentView: a tool for visualization and comparison of nanopore ionic current signals"
+        authors:
+          - "**P. Daneshvar Kakhaki**"
+          - N. Ghohabi Esfahani
+          - S. Akeson
+          - M. Jain
+        publisher: Bioinformatics, 42(4):btag161
+        releaseDate: 2026
+        url: https://github.com/genometechlab/currentview
+
+      - title: Assessment of nanopore RNA modification calling in human cell lines and synthetic systems
+        authors:
+          - N. Ghohabi Esfahani
+          - A. J. Stein
+          - S. Akeson
+          - T. Tzadikario
+          - C. Powell
+          - "**P. Daneshvar Kakhaki**"
+          - et al.
+        publisher: Genome Biology, 27:190
+        releaseDate: 2026
+
+      - title: "Challenges in Video-Based Infant Action Recognition: A Critical Examination of the State of the Art"
+        authors:
+          - E. Hatamimajoumerd†
+          - "**P. Daneshvar Kakhaki**†"
+          - X. Huang
+          - L. Luan
+          - S. Amraee
+          - S. Ostadabbas
+        publisher: IEEE/CVF WACV Workshops, pp. 21–30
+        releaseDate: 2024
+
+      - title: Posture-Based Infant Action Recognition in the Wild with Very Limited Data
+        authors:
+          - X. Huang
+          - L. Luan
+          - E. Hatamimajoumerd
+          - M. Wan
+          - "**P. Daneshvar Kakhaki**"
+          - R. Obeid
+          - S. Ostadabbas
+        publisher: IEEE/CVF CVPR Workshops, pp. 4912–4921
+        releaseDate: 2023
+
+    Presentations:
+      - bullet: "_tRNA Isodecoder Analysis using Nanopore Ionic Current Signals and Deep Learning_ (poster). NHGRI Advances in Genomic Technology Development (AGTD) Meeting, 2026."
+      - bullet: "_Divide the Signal, Conquer tRNA: Nanopore Ionic Current Classification — tRNA and Beyond_ (poster). Keystone Symposia: AI in Molecular Biology, Santa Fe, NM, Sep 2025."
+
+    Teaching:
+      - bullet: "**Supervised Machine Learning**, Teaching Assistant, Northeastern University (Summer 2025)"
+      - bullet: "**Computing Fundamentals for Engineers**, Teaching Assistant, Northeastern University (Fall 2024, Spring 2025)"
+      - bullet: "**Foundations of Programming**, Teaching Assistant, Sharif University of Technology (Fall 2017)"
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Deep Learning
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, TensorFlow, JAX, Hugging Face; CNNs, Transformers, RNNs, multitask learning"
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+      - name: LLMs & NLP
+        icon: fa-solid fa-comments
+        keywords: "LLM fine-tuning (LoRA/PEFT), BERT, text embeddings, prompt engineering"
 
-      - name: English
-        summary: "Fluent"
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, SQL (PostgreSQL), C#, Java; Git, SLURM, multi-GPU & mixed-precision training"
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: ML & Data
+        icon: fa-solid fa-chart-line
+        keywords: "scikit-learn, pandas, NumPy, GMMs, UMAP, statistical analysis"
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Bioinformatics
+        icon: fa-solid fa-dna
+        keywords: "Nanopore signal analysis, BWA-MEM, minimap2, pysam"
