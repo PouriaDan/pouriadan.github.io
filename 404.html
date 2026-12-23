@@ -35,7 +35,11 @@
     .resume-entry { padding: 0.55rem 0; }
     .resume-entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; }
     .resume-entry-title { font-weight: 500; font-size: 1.05rem; }
-    .resume-entry-date { color: var(--global-text-color-light); font-size: 0.9rem; white-space: nowrap; }
+    .resume-entry-date {
+      color: var(--global-text-color-light); font-size: 0.85rem; white-space: nowrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Roboto Mono", monospace;
+    }
+    .resume-date-start, .resume-date-end { display: inline-block; width: 8ch; text-align: left; }
     .resume-entry-org { color: var(--global-text-color-light); }
     .resume-entry-place, .resume-entry-place a { color: var(--global-theme-color); font-weight: 500; }
     .seeking-note { color: #d32f2f; font-weight: 700; }
