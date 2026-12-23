@@ -9,19 +9,21 @@
 <div class="resume-entries">
   {% for entry in sorted_entries %}
     {% capture start_label %}{% if entry.start_date %}{{ entry.start_date | append: '-01' | slice: 0, 10 | date: '%b %Y' }}{% endif %}{% endcapture %}
+    {% assign expected_label = '' %}
     {% assign end_raw = entry.end_date | append: '' %}
     {% if end_raw == '' or end_raw == 'present' %}
       {% assign end_label = 'Present' %}
     {% else %}
       {% capture end_label %}{{ end_raw | append: '-01' | slice: 0, 10 | date: '%b %Y' }}{% endcapture %}
       {% assign end_ym = end_raw | slice: 0, 7 %}
-      {% if end_ym > today %}{% assign end_label = end_label | append: ' (expected)' %}{% endif %}
+      {% if end_ym > today %}{% assign expected_label = 'Expected ' | append: end_label %}{% endif %}
     {% endif %}
 
     {% if include.kind == 'education' %}
       {% assign title = entry.studyType | append: ' in ' | append: entry.area %}
       {% assign org = entry.institution %}
       {% assign details = '' | split: '' %}
+      {% if expected_label != '' %}{% assign details = details | push: expected_label %}{% endif %}
       {% for h in entry.highlights %}{% assign details = details | push: h %}{% endfor %}
       {% if entry.score and entry.score != '' %}{% assign details = details | push: entry.score %}{% endif %}
       {% assign detail = details | join: ' · ' %}
@@ -34,7 +36,7 @@
     <div class="resume-entry">
       <div class="resume-entry-head">
         <span class="resume-entry-title">{{ title }}</span>
-        <span class="resume-entry-date">{{ start_label | strip }} – {{ end_label | strip }}</span>
+        <span class="resume-entry-date"><span class="resume-date-start">{{ start_label | strip }}</span> – <span class="resume-date-end">{{ end_label | strip }}</span></span>
       </div>
       <div class="resume-entry-org">
         <span class="resume-entry-place">{% if entry.url %}<a href="{{ entry.url }}">{{ org }}</a>{% else %}{{ org }}{% endif %}</span>
