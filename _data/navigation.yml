@@ -1,0 +1,9 @@
+# Top-bar sections. Each entry links to an anchor on the single-page home page (_pages/about.md).
+- title: about
+  url: /#top
+- title: experiences
+  url: /#experiences
+- title: education
+  url: /#education
+- title: publications
+  url: /#publications
