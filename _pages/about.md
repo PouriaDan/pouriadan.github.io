@@ -25,7 +25,9 @@ latest_posts:
   enabled: false
 ---
 
-Computer Engineering Ph.D. candidate specializing in deep learning, transformer-based sequence modeling, and computer vision. Builds multitask models for classifying and segmenting large-scale, noisy time-series signals, with first-author publications in bioinformatics and computer vision. Experienced in PyTorch, end-to-end model development, and multi-GPU training, with prior industry experience in data science and software engineering. Seeking Machine Learning Engineering and Applied Research internships.
+Computer Engineering Ph.D. candidate specializing in deep learning, transformer-based sequence modeling, and computer vision. Builds multitask models for classifying and segmenting large-scale, noisy time-series signals, with first-author publications in bioinformatics and computer vision. Experienced in PyTorch, end-to-end model development, and multi-GPU training, with prior industry experience in data science and software engineering.
+
+<p class="seeking-note">I am actively seeking research internship opportunities for Summer 2027 and onward.</p>
 
 <h2 class="section-heading"><a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a></h2>
 {% include news.liquid limit=true %}

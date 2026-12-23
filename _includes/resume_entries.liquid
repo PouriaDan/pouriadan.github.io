@@ -37,7 +37,7 @@
         <span class="resume-entry-date">{{ start_label | strip }} – {{ end_label | strip }}</span>
       </div>
       <div class="resume-entry-org">
-        {% if entry.url %}<a href="{{ entry.url }}">{{ org }}</a>{% else %}{{ org }}{% endif %}
+        <span class="resume-entry-place">{% if entry.url %}<a href="{{ entry.url }}">{{ org }}</a>{% else %}{{ org }}{% endif %}</span>
         {% if entry.location %}· {{ entry.location }}{% endif %}
       </div>
       {% if detail and detail != '' %}
