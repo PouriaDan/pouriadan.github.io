@@ -8,6 +8,14 @@
     #navbar .navbar-brand.social a i { vertical-align: middle; }
     #navbar .navbar-brand.social a img,
     #navbar .navbar-brand.social a svg { width: 1.2rem; height: 1.2rem; margin-bottom: 0; }
+    /* compact single-column resume entries (Experiences / Education) */
+    .resume-entries { margin-bottom: 1rem; }
+    .resume-entry { padding: 0.55rem 0; }
+    .resume-entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; }
+    .resume-entry-title { font-weight: 500; font-size: 1.05rem; }
+    .resume-entry-date { color: var(--global-text-color-light); font-size: 0.9rem; white-space: nowrap; }
+    .resume-entry-org { color: var(--global-text-color-light); }
+    .resume-entry-detail { font-size: 0.9rem; margin-top: 0.1rem; }
   </style>
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">

@@ -25,7 +25,6 @@ cv:
         score: "GPA: 4.0 / 4.0"
         highlights:
           - "Dissertation: tRNA Isodecoder Analysis Using Nanopore Ionic Current Signals and Deep Learning"
-          - Expected May 2028
 
       - institution: Northeastern University
         location: Boston, MA
@@ -53,11 +52,11 @@ cv:
 
     Experience:
       - company: GenomeTechLab, Northeastern University
-        position: Graduate Research Assistant (Advisor - Prof. Miten Jain)
+        position: Graduate Research Assistant
         location: Boston, MA
         start_date: 2024-09
         end_date: present
-        summary: Deep learning for tRNA analysis from nanopore sequencing (Ph.D. research).
+        summary: "Deep learning for tRNA analysis from nanopore sequencing. Advisor: Prof. Miten Jain."
         highlights:
           - Developed tRNAZAP, a multitask transformer that jointly classifies and segments raw, noisy sensor time series, separating near-identical classes (tRNA isodecoders that differ by only a few nucleotides). Trained on millions of signals across multiple GPUs, reaching about 98% accuracy and 0.98 segmentation IoU on models for E. coli and S. cerevisiae.
           - Designed a model-guided alignment stage on top of these predictions (augmented Needleman–Wunsch, Smith–Waterman fallback), recovering 2.6% (E. coli) and 13.1% (S. cerevisiae) more aligned reads than BWA-MEM at higher alignment identity.
@@ -65,11 +64,11 @@ cv:
           - Contributed to a benchmark of nanopore RNA-modification calling across human cell lines and synthetic controls, including in vitro transcription (IVT)–based false-positive correction.
 
       - company: Augmented Cognition Lab (ACLab), Northeastern University
-        position: Graduate Research Assistant (Advisor - Prof. Sarah Ostadabbas)
+        position: Graduate Research Assistant
         location: Boston, MA
         start_date: 2022-09
         end_date: 2024-08
-        summary: Deep learning for video-based infant action recognition.
+        summary: "Deep learning for video-based infant action recognition. Advisor: Prof. Sarah Ostadabbas."
         highlights:
           - Co-led a critical review of video-based infant action recognition, annotating a small infant dataset, benchmarking major state-of-the-art models, and analyzing open challenges quantitatively and qualitatively.
           - Contributed to a posture-based infant action recognition approach using graph convolutional neural networks, designed for in-the-wild video with very limited training data.
@@ -88,6 +87,7 @@ cv:
         location: Tehran, Iran
         start_date: 2019-04
         end_date: 2020-02
+        summary: AI-based trading decision support and BERT-based models of news impact on stock prices.
         highlights:
           - Built an AI-based decision-support system for trading London Stock Exchange–listed equities.
           - Built a model to predict the impact of English-language news on the stock prices of major petroleum firms, using BERT embeddings as features for lightweight neural network and classical ML classifiers.
@@ -97,6 +97,7 @@ cv:
         location: Tehran, Iran
         start_date: 2018-06
         end_date: 2019-03
+        summary: Helped build the data analytics team, with real-time dashboards and 200+ automated reporting tools.
         highlights:
           - Helped establish the company's Data Analytics team, replacing manual Excel reporting with automation.
           - Built a real-time monitoring dashboard with Python and SQL to track business performance.

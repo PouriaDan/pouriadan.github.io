@@ -1,0 +1,48 @@
+{% comment %}
+  Site-local include: compact, single-column resume entries for the home page.
+  Usage: {% include resume_entries.liquid entries=site.data.cv.cv.sections.Experience kind="experience" %}
+         {% include resume_entries.liquid entries=site.data.cv.cv.sections.Education kind="education" %}
+  Data comes from _data/cv.yml (RenderCV format), which also drives the CV PDF.
+{% endcomment %}
+{% assign today = site.time | date: '%Y-%m' %}
+{% assign sorted_entries = include.entries | al_cv_sort_by_date %}
+<div class="resume-entries">
+  {% for entry in sorted_entries %}
+    {% capture start_label %}{% if entry.start_date %}{{ entry.start_date | append: '-01' | slice: 0, 10 | date: '%b %Y' }}{% endif %}{% endcapture %}
+    {% assign end_raw = entry.end_date | append: '' %}
+    {% if end_raw == '' or end_raw == 'present' %}
+      {% assign end_label = 'Present' %}
+    {% else %}
+      {% capture end_label %}{{ end_raw | append: '-01' | slice: 0, 10 | date: '%b %Y' }}{% endcapture %}
+      {% assign end_ym = end_raw | slice: 0, 7 %}
+      {% if end_ym > today %}{% assign end_label = end_label | append: ' (expected)' %}{% endif %}
+    {% endif %}
+
+    {% if include.kind == 'education' %}
+      {% assign title = entry.studyType | append: ' in ' | append: entry.area %}
+      {% assign org = entry.institution %}
+      {% assign details = '' | split: '' %}
+      {% for h in entry.highlights %}{% assign details = details | push: h %}{% endfor %}
+      {% if entry.score and entry.score != '' %}{% assign details = details | push: entry.score %}{% endif %}
+      {% assign detail = details | join: ' · ' %}
+    {% else %}
+      {% assign title = entry.position %}
+      {% assign org = entry.company %}
+      {% assign detail = entry.summary %}
+    {% endif %}
+
+    <div class="resume-entry">
+      <div class="resume-entry-head">
+        <span class="resume-entry-title">{{ title }}</span>
+        <span class="resume-entry-date">{{ start_label | strip }} – {{ end_label | strip }}</span>
+      </div>
+      <div class="resume-entry-org">
+        {% if entry.url %}<a href="{{ entry.url }}">{{ org }}</a>{% else %}{{ org }}{% endif %}
+        {% if entry.location %}· {{ entry.location }}{% endif %}
+      </div>
+      {% if detail and detail != '' %}
+        <div class="resume-entry-detail">{{ detail | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
